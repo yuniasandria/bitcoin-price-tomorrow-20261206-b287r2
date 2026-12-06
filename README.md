@@ -1,4 +1,10 @@
-# Bitcoin Price Tomorrow: One Number, One Reason — v2 (batch 287 recovery)
+# bitcoin-price-tomorrow-20261206-b287r2
+
+[![make.fun · u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aaf2f](https://make.fun/badge/u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aaf2f.svg)](https://make.fun/bounty/u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aaf2f?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aaf2f)
+[![rank](https://make.fun/badge/u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aaf2f/yuniasandria/bitcoin-price-tomorrow-20261206-b287r2/rank.svg)](https://make.fun/bounty/u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aaf2f/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aaf2f)
+[![reward](https://make.fun/badge/u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aaf2f/yuniasandria/bitcoin-price-tomorrow-20261206-b287r2/reward.svg)](https://make.fun/bounty/u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aaf2f?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aaf2f)
+
+Bitcoin Price Tomorrow: One Number, One Reason — v2 (batch 287 recovery). Entered on [make.fun](https://make.fun/bounty/u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aaf2f).
 
 Entry for competition `u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aaf2f`
 (FREE, $2 pot, top 3 paid). Deadline 2026-12-06 23:05 WIB; blind rounds,
